@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { withBase } from 'vitepress'
-import { getAddon, youtubeUrl, type AddonId } from './addons'
+import { getAddon, youtubeShortUrl, youtubeUrl, type AddonId } from './addons'
 import { usePardona } from './usePardona'
 
 /**
  * Video card of an addon: the local preview image (scripts/video-thumb.mjs) with a play
  * button, linking to the video on YouTube in a new tab. Nothing from YouTube is embedded
- * or loaded. Renders nothing when the addon has no `video` in addons.ts.
+ * or loaded. Renders nothing when the addon has no `video` in addons.ts. With a `shortId`
+ * a small line below the card links to the YouTube Short.
  */
 const props = defineProps<{ id: AddonId }>()
 
@@ -17,36 +18,48 @@ const t = computed(() => texts.value.video)
 </script>
 
 <template>
-  <figure v-if="video" class="addon-video">
-    <a
-      class="addon-video-link"
-      :href="youtubeUrl(video.youtubeId)"
-      target="_blank"
-      rel="noopener noreferrer"
-      :aria-label="t.aria"
-    >
-      <span class="addon-video-frame">
-        <img
-          class="addon-video-img"
-          :src="withBase(video.thumb.src)"
-          :width="video.thumb.width"
-          :height="video.thumb.height"
-          :alt="t.alt"
-          loading="lazy"
-          decoding="async"
-        />
-        <svg class="addon-video-play" viewBox="0 0 72 72" width="72" height="72" aria-hidden="true" focusable="false">
-          <circle class="addon-video-play-disc" cx="36" cy="36" r="34" />
-          <path class="addon-video-play-arrow" d="M29 22.5v27a1.5 1.5 0 0 0 2.3 1.27l21.2-13.5a1.5 1.5 0 0 0 0-2.54L31.3 21.23A1.5 1.5 0 0 0 29 22.5z" />
-        </svg>
-      </span>
-    </a>
-    <!-- The link's ::after covers the caption too, so one link serves the whole card. -->
-    <figcaption class="addon-video-caption">
-      <span class="addon-video-watch">{{ t.watch }}</span>
-      <span class="addon-video-note">{{ t.note }}</span>
-    </figcaption>
-  </figure>
+  <template v-if="video">
+    <figure class="addon-video" :class="{ 'has-short': video.shortId }">
+      <a
+        class="addon-video-link"
+        :href="youtubeUrl(video.youtubeId)"
+        target="_blank"
+        rel="noopener noreferrer"
+        :aria-label="t.aria"
+      >
+        <span class="addon-video-frame">
+          <img
+            class="addon-video-img"
+            :src="withBase(video.thumb.src)"
+            :width="video.thumb.width"
+            :height="video.thumb.height"
+            :alt="t.alt"
+            loading="lazy"
+            decoding="async"
+          />
+          <svg class="addon-video-play" viewBox="0 0 72 72" width="72" height="72" aria-hidden="true" focusable="false">
+            <circle class="addon-video-play-disc" cx="36" cy="36" r="34" />
+            <path class="addon-video-play-arrow" d="M29 22.5v27a1.5 1.5 0 0 0 2.3 1.27l21.2-13.5a1.5 1.5 0 0 0 0-2.54L31.3 21.23A1.5 1.5 0 0 0 29 22.5z" />
+          </svg>
+        </span>
+      </a>
+      <!-- The link's ::after covers the caption too, so one link serves the whole card. -->
+      <figcaption class="addon-video-caption">
+        <span class="addon-video-watch">{{ t.watch }}</span>
+        <span class="addon-video-note">{{ t.note }}</span>
+      </figcaption>
+    </figure>
+    <!-- Outside the figure: the card link's ::after covers the whole figure. -->
+    <p v-if="video.shortId" class="addon-video-short">
+      <a
+        class="addon-video-short-link"
+        :href="youtubeShortUrl(video.shortId)"
+        target="_blank"
+        rel="noopener noreferrer"
+        :aria-label="t.shortAria"
+      >{{ t.short }}</a>
+    </p>
+  </template>
 </template>
 
 <style scoped>
@@ -171,6 +184,37 @@ const t = computed(() => texts.value.video)
 .addon-video-link:focus-visible .addon-video-frame {
   outline: 2px solid #ffd140;
   outline-offset: 3px;
+}
+
+/* Short link: small like the caption's second line, gold, left-aligned below the card. */
+.addon-video.has-short {
+  margin-bottom: 0;
+}
+
+.addon-video-short {
+  margin: 0.5rem 0 28px;
+  font-family: var(--vp-font-family-base);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.addon-video-short-link,
+.addon-video-short-link:visited {
+  color: #ffd140;
+  text-decoration: none;
+}
+
+.addon-video-short-link:hover {
+  color: #ffd140;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.addon-video-short-link:focus-visible {
+  outline: 2px solid #ffd140;
+  outline-offset: 2px;
+  border-radius: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {

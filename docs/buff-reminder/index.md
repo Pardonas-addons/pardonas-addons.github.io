@@ -24,9 +24,9 @@ Pardona's Buff Reminder shows every buff you are missing in one small list on yo
 Every class. Classes with many self-buffs (Priest, Mage, Paladin, Warlock, Shaman, Hunter) get the most out of it; every class benefits from the food, flask, scroll and supply reminders.
 
 ## Versions
-- **Stable:** 1.6.0 – new: **Low spell rank warning** (beta) on the new **Ranks** tab.
+- **Stable:** 1.6.1 – new (beta): **Mute all reminders**, **Quiet in rested areas** and **Show when a spell cannot be cast right now**; the low spell rank warning now shows right away outside of combat.
 - **Beta:** none at the moment.
 
 Since 1.5.0 the expiry warning, supplies and restocking at vendors, stones, oils and poisons by click, elixirs, scrolls, tracking and the variant menu are no longer beta and are on by default.
 
-Features marked **(beta)** are experimental: on in beta builds, off by default in releases. You can switch them on in the settings at any time. Currently in beta: pet reminders, group buffs and the low spell rank warning.
+Features marked **(beta)** are experimental: on in beta builds, off by default in releases. You can switch them on in the settings at any time. Currently in beta: pet reminders, group buffs, the low spell rank warning, mute all reminders, quiet in rested areas and the not-castable display.

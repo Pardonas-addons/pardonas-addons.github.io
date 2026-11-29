@@ -202,6 +202,7 @@ To give an addon a video:
 
    The script takes the largest available YouTube preview, crops letterbox bars to 16:9 and writes a JPEG without metadata. It prints the size.
 2. Set `video: { youtubeId, thumb: { src: '/video/<name>.jpg', width, height } }` for the addon in `docs/.vitepress/theme/addons.ts`.
+   Optional: `shortId` is the ID of a YouTube Short of the same addon. It gets no preview image; `AddonVideo.vue` only shows a small link below the video card (texts `video.short` and `video.shortAria` in the language files).
 3. Put `<AddonVideo id="…" />` on the addon's page (EN and DE). The `[Video]` link in the addon's card on the home page appears automatically.
 
 The footer links to the YouTube channel (`youtubeChannel` in `addons.ts`) in the same way.

@@ -38,12 +38,12 @@ Every setting is explained on [Settings](./settings).
 
 The small hint line under each reminder always tells you what a click does. Left-click needs **Left-click casts buff** to be on (default).
 
-**Mute:** right-click → **5 min**, **15 min**, **60 min** or **Session**. `/br unmute` or **Unmute all** clears every mute.
+**Mute:** right-click → **5 min**, **15 min**, **60 min** or **Session**. `/br unmute` or **Unmute all** clears every mute. With **Mute all reminders** (beta) the menu also mutes all reminders at once – see [Features](./features#display).
 
 In combat the list cannot change (WoW protects clickable buttons in combat). Reminders already shown can still be clicked; new ones appear after combat.
 
 ## One key for everything
-Bind **Use top warning** under **Options › Keybindings › Pardona's Addons › Buff Reminder**. The key does the most urgent thing: first the topmost missing reminder, then the topmost buff that is about to expire. Supply warnings and the eating line are skipped. A reminder you just used is skipped for 1.5 seconds, so no item is used twice by accident. In combat, items work once per fight; spells as often as you like. Lines of the low spell rank warning are skipped too.
+Bind **Use top warning** under **Options › Keybindings › Pardona's Addons › Buff Reminder**. The key does the most urgent thing: first the topmost missing reminder, then the topmost buff that is about to expire. Supply warnings and the eating line are skipped. A reminder you just used is skipped for 1.5 seconds, so no item is used twice by accident. In combat, items work once per fight; spells as often as you like. Lines of the low spell rank warning are skipped too. With **Show when a spell cannot be cast right now** (beta) it also skips lines whose spell cannot be cast right now (out of combat).
 
 Macro alternative: `/click PardonasBuffReminderKeyButton`
 
@@ -54,6 +54,7 @@ Macro alternative: `/click PardonasBuffReminderKeyButton`
 | `/br move` / `/br lock` | unlock / lock the list for moving |
 | `/br test` | show a test reminder |
 | `/br unmute` | clear all mutes |
+| `/br mute <1-1440>` / `/br mute session` | mute all reminders for N minutes or the session (beta; works even with the switch off) |
 | `/br minimap` | show or hide the shared Pardona minimap button |
 | `/br auras` | list your active buffs with name and spell ID |
 | `/br debug` | information for bug reports, including all Pardona addons |

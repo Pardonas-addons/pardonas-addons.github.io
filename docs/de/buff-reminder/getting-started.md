@@ -38,12 +38,12 @@ Mit **Neue Warnungen erscheinen** **unterhalb** oder **oberhalb** legst du fest,
 
 Die kleine Hinweiszeile unter jeder Erinnerung sagt dir immer, was ein Klick tut. Der Linksklick braucht **Linksklick zaubert Buff** (standardmäßig an).
 
-**Stummschalten:** Rechtsklick → **5 Min**, **15 Min**, **60 Min** oder **Sitzung**. `/br unmute` oder **Stumm aufheben** hebt alle Stummschaltungen auf.
+**Stummschalten:** Rechtsklick → **5 Min**, **15 Min**, **60 Min** oder **Sitzung**. `/br unmute` oder **Stumm aufheben** hebt alle Stummschaltungen auf. Mit **Alles stummschalten** (beta) schaltet das Menü auch alle Erinnerungen auf einmal stumm – siehe [Funktionen](./features#anzeige).
 
 Im Kampf kann sich die Liste nicht ändern (WoW schützt anklickbare Knöpfe im Kampf). Schon angezeigte Erinnerungen lassen sich weiter anklicken; neue erscheinen nach dem Kampf.
 
 ## Eine Taste für alles
-Belege **Oberste Warnung auslösen** unter **Optionen › Tastaturbelegung › Pardona's Addons › Buff Reminder**. Die Taste erledigt das Dringendste: zuerst die oberste fehlende Erinnerung, dann den obersten Buff, der gleich abläuft. Vorratswarnungen und die Zeile „Isst …“ überspringt sie. Eine eben benutzte Erinnerung wird 1,5 Sekunden übersprungen, damit kein Item versehentlich doppelt verbraucht wird. Im Kampf gehen Items einmal pro Kampf, Zauber beliebig oft. Auch Zeilen der Rang-Warnung überspringt die Taste.
+Belege **Oberste Warnung auslösen** unter **Optionen › Tastaturbelegung › Pardona's Addons › Buff Reminder**. Die Taste erledigt das Dringendste: zuerst die oberste fehlende Erinnerung, dann den obersten Buff, der gleich abläuft. Vorratswarnungen und die Zeile „Isst …“ überspringt sie. Eine eben benutzte Erinnerung wird 1,5 Sekunden übersprungen, damit kein Item versehentlich doppelt verbraucht wird. Im Kampf gehen Items einmal pro Kampf, Zauber beliebig oft. Auch Zeilen der Rang-Warnung überspringt die Taste. Mit **Anzeigen, wenn ein Zauber gerade nicht wirkbar ist** (beta) überspringt sie außerdem Zeilen, deren Zauber gerade nicht wirkbar ist (außerhalb des Kampfes).
 
 Makro-Alternative: `/click PardonasBuffReminderKeyButton`
 
@@ -54,6 +54,7 @@ Makro-Alternative: `/click PardonasBuffReminderKeyButton`
 | `/br move` / `/br lock` | Liste zum Verschieben entsperren / fixieren |
 | `/br test` | Test-Erinnerung anzeigen |
 | `/br unmute` | alle Stummschaltungen aufheben |
+| `/br mute <1-1440>` / `/br mute session` | alle Erinnerungen N Minuten oder die Sitzung stummschalten (beta; geht auch bei ausgeschaltetem Schalter) |
 | `/br minimap` | gemeinsamen Pardona-Minimap-Button ein/aus |
 | `/br auras` | aktive Buffs mit Namen und Spell-ID auflisten |
 | `/br debug` | Angaben für Fehlermeldungen, inkl. aller Pardona-Addons |

@@ -16,6 +16,9 @@ Alle Einstellungen: [Einstellungen › Anzeige](./settings#anzeige)
 - **Größe** und **Deckkraft** der Liste
 - Die aktuelle Taste für **Oberste Warnung auslösen**
 - **Warnung vor Ablauf**: warnt, bevor ein Buff ausläuft. **Schwelle** legt fest, wann (Anteil an der Laufzeit des Buffs), **Deckkraft (relativ)**, wie blass die Warnung im Vergleich zur Liste ist. Läuft der Buff ab, wird die Warnung sofort zur Fehlt-Erinnerung. Gifte laufen auch nach Ladungen ab: Die Warnung erscheint, wenn die Zeit **oder** die Ladungen knapp werden, z. B. „Gift Haupthand läuft ab · 12 Ladungen“.
+- **Alles stummschalten** (beta): schaltet alle Erinnerungen auf einmal stumm, für **5 Min**, **15 Min**, **60 Min** oder die **Sitzung** – über das Rechtsklick-Menü jeder Erinnerung (die graue Zeile **+ Alle Erinnerungen stummschalten** klappt die Knöpfe auf), über das Pardona-Minimap-Menü (**Alles stummschalten (Sitzung)**) oder mit `/br mute <1-1440>` bzw. `/br mute session`. Solange stumm, erscheint nichts im Bild, nur je eine Chatzeile zu Beginn und am Ende; der Pardona-Tooltip zeigt **Stumm**. **Stumm aufheben** oder `/br unmute` beendet es vorher.
+- **Ruhe in Rastgebieten (Gasthäuser, Städte)** (beta): keine Erinnerungen, Chatwarnungen und Töne, solange du in einem Gasthaus oder einer Stadt rastest. **Vorräte trotzdem anzeigen** (standardmäßig an) lässt Vorratswarnungen stehen; Rang-Warnungen erscheinen immer. Standardmäßig aus – auch in Beta-Versionen.
+- **Anzeigen, wenn ein Zauber gerade nicht wirkbar ist** (beta): Eine Erinnerung, deren Zauber du gerade nicht wirken kannst, zeigt den Grund. Fehlendes Reagenz: graues Icon, „Arkanes Pulver fehlt“. Nicht genug Mana, Wut oder Energie: Icon in der Farbe der Ressource (Mana blau, Wut rot, Energie gelb), „Nicht genug Mana“. Abklingzeit: normales Icon, „Bereit in 1:23“. Sonst: graues Icon, „Gerade nicht wirkbar“. Der Grund ersetzt die Hinweiszeile; bei Kompakt steht er im Tooltip. Außerhalb des Kampfes überspringt die Taste **Oberste Warnung auslösen** solche Zeilen.
 
 <DocShotRow>
   <DocShot src="/shots/br-style-pardona.png" alt="Warnliste im Stil Pardona" :width="424" :height="563" caption="Pardona" />
@@ -54,9 +57,9 @@ Alle Einstellungen: [Einstellungen › Weitere Buffs](./settings#weitere-buffs)
 ## Ränge <Badge type="warning" text="beta" />
 Alle Einstellungen: [Einstellungen › Ränge](./settings#range)
 
-**Warnung bei niedrigen Zauberrängen** (beta): Nach einem Kampf meldet das Addon, wenn du einen niedrigeren Rang eines Zaubers gewirkt hast als den höchsten erlernten – bei allen Zaubern, nicht nur Buffs, auch bei Heil- und Schadenszaubern. Je Zauber erscheint eine Zeile, z. B. **Geringes Heilen: Rang 1 gewirkt - Rang 3 erlernt (2x)**.
+**Warnung bei niedrigen Zauberrängen** (beta): Das Addon meldet, wenn du einen niedrigeren Rang eines Zaubers gewirkt hast als den höchsten erlernten – außerhalb des Kampfes sofort, im Kampf gewirkte Ränge nach dem Kampf. Das gilt für alle Zauber, nicht nur Buffs, auch für Heil- und Schadenszauber. Je Zauber erscheint eine Zeile, z. B. **Geringes Heilen: Rang 1 gewirkt (2x)** mit der Hinweiszeile **Rang 3 erlernt - Rechtsklick für Optionen**. **Ruhe in Rastgebieten** blendet diese Zeilen nicht aus, **Alles stummschalten** schon.
 
-- Linksklick schließt die Zeile. Wirkst du den niedrigen Rang wieder, kommt sie nach dem nächsten Kampf zurück.
+- Linksklick schließt die Zeile. Wirkst du den niedrigen Rang wieder, kommt sie außerhalb des Kampfes sofort zurück, sonst nach dem Kampf.
 - Rechtsklick öffnet ein Menü: **Rang N von &lt;Zauber&gt; akzeptieren** behält den Rang bewusst, **Alle Ränge von &lt;Zauber&gt; akzeptieren** beendet die Warnung für diesen Zauber, **Auf Aktionsleisten durch Rang M ersetzen** tauscht den Zauber auf allen Aktionstasten (nur außerhalb des Kampfes; Makros bleiben unverändert). Dazu kommen die üblichen Stummschalt-Knöpfe.
 - Akzeptierte Ränge gelten pro Charakter und stehen im Tab **Ränge**; das **X** entfernt einen wieder.
 - Die Taste **Oberste Warnung auslösen** überspringt diese Zeilen.
@@ -94,4 +97,4 @@ Alle Einstellungen: [Einstellungen › Gruppe](./settings#gruppe)
 <DocShot src="/shots/br/s10-group-line.png" alt="Gruppenbuff-Zeile mit den Mitgliedern, denen er fehlt" :width="362" :height="87" />
 
 ## Rechtsklick-Menü
-Ein Fenster mit Icon und Titel der Erinnerung, Items oder Varianten mit Icons und Anzahl (die Zeile, die der Linksklick nehmen würde, ist als **beste Wahl** markiert, ★ markiert Favoriten), den Stumm-Knöpfen und **Anzeige verschieben**. Esc schließt es.
+Ein Fenster mit Icon und Titel der Erinnerung, Items oder Varianten mit Icons und Anzahl (die Zeile, die der Linksklick nehmen würde, ist als **beste Wahl** markiert, ★ markiert Favoriten), den Stumm-Knöpfen (mit **Alles stummschalten** (beta): die graue Zeile **+ Alle Erinnerungen stummschalten**, die dieselben Knöpfe für alle Erinnerungen aufklappt) und **Anzeige verschieben**. Esc schließt es.
