@@ -33,6 +33,10 @@ Schalter mit <Badge type="warning" text="beta" /> sind experimentell: in Beta-Ve
 | **Warnung vor Ablauf** | Warnt kurz bevor ein Buff ausläuft, als blasse Zeile unter den fehlenden Buffs. | an |
 | **Schwelle** | Die Warnung erscheint, wenn die Restzeit – bei Giften auch die Ladungen – auf diesen Anteil fällt. 5–50 %. | 10 % |
 | **Deckkraft (relativ)** | Wie blass die Ablauf-Zeile im Vergleich zur Liste ist. 20–100 %. | 50 % |
+| **Alles stummschalten** <Badge type="warning" text="beta" /> | Ergänzt **+ Alle Erinnerungen stummschalten** in jedem Rechtsklick-Menü und **Alles stummschalten (Sitzung)** im Pardona-Minimap-Menü. `/br mute` funktioniert auch, wenn der Schalter aus ist. | an in Beta |
+| **Ruhe in Rastgebieten (Gasthäuser, Städte)** <Badge type="warning" text="beta" /> | Keine Erinnerungen, Chatwarnungen oder Töne, solange du rastest; Rang-Warnungen erscheinen trotzdem. | aus (auch in Beta) |
+| **Vorräte trotzdem anzeigen** | Nur mit **Ruhe in Rastgebieten**: Vorratswarnungen erscheinen auch beim Rasten. Ausgegraut, solange der Schalter darüber aus ist. | an |
+| **Anzeigen, wenn ein Zauber gerade nicht wirkbar ist** <Badge type="warning" text="beta" /> | Zeigt, warum ein Zauber nicht wirkbar ist: Icon in der Farbe der Ressource, graues Icon bei fehlendem Reagenz, Countdown der Abklingzeit; der Grund steht in der Hinweiszeile. | an in Beta |
 
 <DocShot src="/shots/br/e09-dropdown-sound.png" alt="Auswahlliste Ton aufgeklappt" :width="230" :height="672" />
 
@@ -98,7 +102,7 @@ Lass **Weitere Buffs nur in Instanzen** beim Leveln an – Essen und Fläschchen
 
 | Einstellung | Wirkung | Standard |
 |---|---|---|
-| **Warnung bei niedrigen Zauberrängen** <Badge type="warning" text="beta" /> | Warnt nach einem Kampf, wenn du einen niedrigeren Rang eines Zaubers gewirkt hast als den höchsten erlernten. | an in Beta |
+| **Warnung bei niedrigen Zauberrängen** <Badge type="warning" text="beta" /> | Warnt, wenn du einen niedrigeren Rang eines Zaubers gewirkt hast als den höchsten erlernten – außerhalb des Kampfes sofort, im Kampf nach dem Kampf. | an in Beta |
 | **Akzeptierte Ränge** | Zauber, deren niedrigen Rang du per Rechtsklick akzeptiert hast: Icon, Name, **Rang N** oder **alle Ränge**. Das **X** entfernt einen Eintrag. Leer: **Noch keine akzeptierten Ränge.** Gilt pro Charakter. | leer |
 
 ## Vorräte

@@ -112,7 +112,9 @@ const en: PardonaLocale = {
           watch: 'Watch the video on YouTube',
           note: 'youtube.com · opens in a new tab',
           aria: 'Watch the Buff Reminder video on YouTube (opens in a new tab)',
-          alt: 'Preview image of the Buff Reminder video'
+          alt: 'Preview image of the Buff Reminder video',
+          short: 'Short version: 27 seconds on YouTube Shorts',
+          shortAria: 'Watch the 27-second short on YouTube (opens in a new tab)'
         },
         placeholderShot: 'Placeholder screenshot',
         shotAlt: {

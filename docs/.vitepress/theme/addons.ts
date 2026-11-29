@@ -63,7 +63,12 @@ export interface Addon {
    * Video on YouTube. The site only links to it (AddonVideo.vue, [Video] link) and never
    * embeds anything: the preview image is a local copy made with scripts/video-thumb.mjs.
    */
-  video?: { youtubeId: string; thumb: Shot }
+  video?: {
+    youtubeId: string
+    thumb: Shot
+    /** YouTube Short of the same addon; only linked below the video card (no preview image). */
+    shortId?: string
+  }
 }
 
 export const qualityColors: Record<Quality, string> = {
@@ -76,7 +81,7 @@ export const addons: Addon[] = [
   {
     id: 'buffReminder',
     quality: 'epic',
-    versions: { stable: '1.6.0' },
+    versions: { stable: '1.6.1' },
     handbook: '/buff-reminder/',
     repo: 'https://github.com/Pardonas-addons/pardonas-buff-reminder',
     stores: {
@@ -84,7 +89,11 @@ export const addons: Addon[] = [
       wago: 'https://addons.wago.io/addons/pardonas-buff-reminder'
     },
     available: true,
-    video: { youtubeId: '-YVPeKhhIGg', thumb: { src: '/video/br-intro.jpg', width: 1280, height: 720 } },
+    video: {
+      youtubeId: '-YVPeKhhIGg',
+      thumb: { src: '/video/br-intro.jpg', width: 1280, height: 720 },
+      shortId: '4tBuJJkUlD8'
+    },
     shot: { src: '/shots/br-list-menu.png', width: 798, height: 563, fit: 'fill' }
   },
   {
@@ -130,6 +139,11 @@ export const youtubeChannel = 'https://www.youtube.com/@pardonas-addons'
 /** Watch page of a YouTube video (a plain link; nothing is embedded). */
 export function youtubeUrl(id: string): string {
   return 'https://www.youtube.com/watch?v=' + id
+}
+
+/** Page of a YouTube Short (a plain link; nothing is embedded). */
+export function youtubeShortUrl(id: string): string {
+  return 'https://www.youtube.com/shorts/' + id
 }
 
 /**

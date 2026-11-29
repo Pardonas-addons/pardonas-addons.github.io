@@ -15,7 +15,7 @@ Das Addon wartet etwa eine Sekunde, bevor es einen fehlenden Buff zeigt, damit k
 WoW erlaubt Addons nicht, anklickbare Knöpfe im Kampf zu ändern. Schon angezeigte Erinnerungen funktionieren weiter; neue oder geänderte erscheinen nach dem Kampf. Verschieben und Einstellungen ändern geht im Kampf nicht.
 
 ## Die Taste tut nichts
-Sie reagiert nur auf fehlende oder ablaufende Buffs, nicht auf Vorratswarnungen und nicht, während du isst. Direkt nach einer Benutzung überspringt sie diese Erinnerung 1,5 Sekunden. Prüfe die Belegung unter **Optionen › Tastaturbelegung › Pardona's Addons › Buff Reminder**.
+Sie reagiert nur auf fehlende oder ablaufende Buffs, nicht auf Vorratswarnungen und nicht, während du isst. Direkt nach einer Benutzung überspringt sie diese Erinnerung 1,5 Sekunden. Prüfe die Belegung unter **Optionen › Tastaturbelegung › Pardona's Addons › Buff Reminder**. Mit **Anzeigen, wenn ein Zauber gerade nicht wirkbar ist** (beta) überspringt sie außerdem Zeilen, deren Zauber gerade nicht wirkbar ist.
 
 ## Eine Vorratswarnung ist verschwunden
 Du hast sie vermutlich außerhalb einer Stadt angeklickt: Sie kommt im nächsten Gasthaus, in der nächsten Stadt, beim Händler oder an der Bank wieder. Unter ihrer **Kritisch**-Menge kommt sie immer zurück.
@@ -28,6 +28,9 @@ Angeboten wird nur Essen, das „Satt“ gibt (normales Essen und Wasser nicht).
 
 ## Segen werden in meiner Gruppe nicht geprüft
 Mit geladenem Pally Power überlässt das Addon die Segen Pally Power (**Aus, solange Pally Power geladen ist**).
+
+## Ich bekomme in Gasthäusern und Städten keine Erinnerungen
+**Ruhe in Rastgebieten (Gasthäuser, Städte)** (beta) ist an: Solange du rastest, bleiben Erinnerungen, Chatwarnungen und Töne aus. Nimm den Haken im Tab **Anzeige** heraus. Prüfe auch, ob alle Erinnerungen stummgeschaltet sind – der Pardona-Tooltip zeigt dann **Stumm**; `/br unmute` beendet das.
 
 ## Ich nutze bewusst einen niedrigeren Rang
 Rechtsklick auf die Zeile und **Rang N von &lt;Zauber&gt; akzeptieren** oder **Alle Ränge von &lt;Zauber&gt; akzeptieren** wählen. Akzeptierte Ränge stehen im Tab **Ränge**; das **X** entfernt sie wieder. Ganz abschalten: dort **Warnung bei niedrigen Zauberrängen** abhaken.

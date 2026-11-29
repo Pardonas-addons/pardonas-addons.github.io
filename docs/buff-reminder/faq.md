@@ -15,7 +15,7 @@ The addon waits about a second before it shows a missing buff, so short gaps aft
 WoW does not let addons change clickable buttons in combat. Reminders already shown still work; new or changed ones appear after combat. Moving the list and changing settings is not possible in combat.
 
 ## The keybinding does nothing
-It only acts on missing or expiring buffs, not on supply warnings or while you are eating. Right after using a reminder it skips that one for 1.5 seconds. Check the key under **Options › Keybindings › Pardona's Addons › Buff Reminder**.
+It only acts on missing or expiring buffs, not on supply warnings or while you are eating. Right after using a reminder it skips that one for 1.5 seconds. Check the key under **Options › Keybindings › Pardona's Addons › Buff Reminder**. With **Show when a spell cannot be cast right now** (beta) it also skips lines whose spell cannot be cast right now.
 
 ## A supply warning disappeared
 You probably left-clicked it outside of town: it comes back at the next inn, city, vendor or bank. Below its **Critical** amount it always comes back.
@@ -28,6 +28,9 @@ Only food that gives Well Fed is offered (plain food and water are not). If a bu
 
 ## Paladin blessings are not checked in my group
 With Pally Power loaded the addon leaves blessings to Pally Power (**Off while Pally Power is loaded**).
+
+## I get no reminders in inns or cities
+**Quiet in rested areas (inns, cities)** (beta) is on: while you are resting, reminders, chat warnings and sounds stay off. Untick it on the **Display** tab. Also check whether all reminders are muted – the Pardona tooltip then shows **Muted**; `/br unmute` ends it.
 
 ## I use a lower spell rank on purpose
 Right-click the line and pick **Accept Rank N of &lt;spell&gt;** or **Accept all ranks of &lt;spell&gt;**. Accepted ranks are listed on the **Ranks** tab, where the **x** removes them again. To turn the warning off completely, untick **Low spell rank warning** there.

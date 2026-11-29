@@ -16,6 +16,9 @@ All settings: [Settings › Display](./settings#display)
 - **Size** and **Opacity** of the list
 - The current key for **Use top warning**
 - **Expiry warning**: warns before a buff runs out. **Threshold** sets when (share of the buff's duration), **Opacity (relative)** how faint the warning is compared to the list. When the buff runs out, the warning turns into a missing reminder right away. Poisons also run out of charges: the warning appears when the time **or** the charges run low, e.g. "Main-hand poison expires · 12 charges".
+- **Mute all reminders** (beta): mutes every reminder at once for **5 min**, **15 min**, **60 min** or the **Session** – from the right-click menu of any reminder (the grey line **+ Mute all reminders** unfolds the buttons), from the Pardona minimap menu (**Mute all (session)**) or with `/br mute <1-1440>` or `/br mute session`. Nothing shows on screen while muted, only a chat line at the start and the end; the Pardona tooltip shows **Muted**. **Unmute all** or `/br unmute` ends it early.
+- **Quiet in rested areas (inns, cities)** (beta): no reminders, chat warnings or sounds while you are resting in an inn or a city. **Still show supplies** (on by default) keeps supply warnings visible; spell rank warnings always show. Off by default – also in beta builds.
+- **Show when a spell cannot be cast right now** (beta): a reminder whose spell you cannot cast right now shows why. Missing reagent: grey icon, "No Arcane Powder". Not enough mana, rage or energy: icon in the color of the resource (mana blue, rage red, energy yellow), "Not enough mana". Cooldown: normal icon, "Ready in 1:23". Otherwise: grey icon, "Cannot cast right now". The reason replaces the hint line; in Compact it is in the tooltip. Out of combat the **Use top warning** key skips such lines.
 
 <DocShotRow>
   <DocShot src="/shots/br-style-pardona.png" alt="Warning list in the Pardona style" :width="424" :height="563" caption="Pardona" />
@@ -54,9 +57,9 @@ All settings: [Settings › Other Buffs](./settings#other-buffs)
 ## Ranks <Badge type="warning" text="beta" />
 All settings: [Settings › Ranks](./settings#ranks)
 
-**Low spell rank warning** (beta): after a fight, the addon tells you if you cast a lower rank of a spell than the highest one you know – any spell, not only buffs, heals and damage spells too. Each spell gets one line, e.g. **Lesser Heal: Rank 1 used - Rank 3 known (2x)**.
+**Low spell rank warning** (beta): the addon tells you if you cast a lower rank of a spell than the highest one you know – right away outside of combat, after the fight for ranks cast in combat. Any spell counts, not only buffs: heals and damage spells too. Each spell gets one line, e.g. **Lesser Heal: Rank 1 used (2x)** with the hint line **Rank 3 known - right-click for options**. **Quiet in rested areas** does not hide these lines; **Mute all reminders** does.
 
-- Left-click dismisses the line. If you use the low rank again, it comes back after the next fight.
+- Left-click dismisses the line. If you use the low rank again, it comes back right away outside of combat, otherwise after the fight.
 - Right-click opens a menu: **Accept Rank N of &lt;spell&gt;** keeps this rank on purpose, **Accept all ranks of &lt;spell&gt;** stops the warning for this spell, **Replace on action bars with Rank M** swaps the spell on all your action buttons (out of combat only; macros are not changed). The usual mute buttons are there too.
 - Accepted ranks are saved per character and listed on the **Ranks** tab; the **x** removes one again.
 - The **Use top warning** key skips these lines.
@@ -94,4 +97,4 @@ All settings: [Settings › Group](./settings#group)
 <DocShot src="/shots/br/s10-group-line.png" alt="Group buff line with the members who miss it" :width="362" :height="87" />
 
 ## Right-click menu
-One window with the reminder's icon and title, items or variants with icons and counts (the line left-click would use is marked **best choice**, ★ marks favorites), the mute buttons and **Move display**. Esc closes it.
+One window with the reminder's icon and title, items or variants with icons and counts (the line left-click would use is marked **best choice**, ★ marks favorites), the mute buttons (with **Mute all reminders** (beta) on: the grey line **+ Mute all reminders** that unfolds the same buttons for all reminders) and **Move display**. Esc closes it.

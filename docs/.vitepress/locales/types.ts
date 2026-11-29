@@ -43,6 +43,10 @@ export interface PardonaTexts {
     aria: string
     /** Alt text of the preview image. */
     alt: string
+    /** Text of the short link below the card. */
+    short: string
+    /** aria-label of the short link. */
+    shortAria: string
   }
   /** Caption of a ShotFrame that shows a mock instead of a screenshot. */
   placeholderShot: string

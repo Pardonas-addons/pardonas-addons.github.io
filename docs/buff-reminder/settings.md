@@ -33,6 +33,10 @@ Switches marked <Badge type="warning" text="beta" /> are experimental: on in bet
 | **Expiry warning** | Warns shortly before a buff runs out, as a faint line under the missing reminders. | on |
 | **Threshold** | The warning appears when the remaining time – for poisons also the charges – drops to this share. 5–50 %. | 10 % |
 | **Opacity (relative)** | How faint the expiry line is compared to the list. 20–100 %. | 50 % |
+| **Mute all reminders** <Badge type="warning" text="beta" /> | Adds **+ Mute all reminders** to every right-click menu and **Mute all (session)** to the Pardona minimap menu. `/br mute` works even when it is off. | on in beta |
+| **Quiet in rested areas (inns, cities)** <Badge type="warning" text="beta" /> | No reminders, chat warnings or sounds while you are resting; spell rank warnings still show. | off (also in beta) |
+| **Still show supplies** | Only with **Quiet in rested areas**: supply warnings still appear while resting. Greyed out while the switch above is off. | on |
+| **Show when a spell cannot be cast right now** <Badge type="warning" text="beta" /> | Shows why a spell cannot be cast: icon in the resource color, grey icon for a missing reagent, cooldown countdown; the reason in the hint line. | on in beta |
 
 <DocShot src="/shots/br/e09-dropdown-sound.png" alt="Sound list opened" :width="230" :height="672" />
 
@@ -98,7 +102,7 @@ Leave **Other buffs only in instances** on while levelling – food and flask re
 
 | Setting | What it does | Default |
 |---|---|---|
-| **Low spell rank warning** <Badge type="warning" text="beta" /> | Warns after a fight when you cast a lower rank of a spell than the highest one you know. | on in beta |
+| **Low spell rank warning** <Badge type="warning" text="beta" /> | Warns when you cast a lower rank of a spell than the highest one you know – right away outside of combat, after the fight in combat. | on in beta |
 | **Accepted ranks** | Spells whose low rank you accepted by right-click: icon, name, **Rank N** or **all ranks**. The **x** removes an entry. Empty: **No accepted ranks yet.** Saved per character. | empty |
 
 ## Supplies
