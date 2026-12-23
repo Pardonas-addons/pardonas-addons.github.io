@@ -8,8 +8,6 @@ description: "Buff Reminder for Priests: keeps Fortitude, Inner Fire, Divine Spi
 
 Priests carry the most self-buffs and the most group buffs of all. The Buff Reminder keeps them all up, casts the prayers on your group and makes sure you never run out of candles.
 
-Features marked <Badge type="warning" text="beta" /> are experimental: on in beta versions, off by default in releases – see [Versions](../#versions).
-
 ## At a glance
 | Reminder | Shows when | Left-click | Tab |
 |---|---|---|---|
@@ -18,7 +16,7 @@ Features marked <Badge type="warning" text="beta" /> are experimental: on in bet
 | Divine Spirit | you don't have it (talent) | casts it | **Class Buffs** |
 | Shadow Protection | you don't have it | casts it | **Class Buffs** |
 | Vampiric Embrace, Shadowform | you don't have it (off by default) | casts it | **Class Buffs** |
-| Prayers <Badge type="warning" text="beta" /> | party or raid members miss a buff | group version on one of them | **Group** |
+| Prayers | party or raid members miss a buff | group version on one of them | **Group** |
 | Candles, feathers | fewer than **Min.** in your bags | outside of towns: remind me in the next town; at a vendor: restock | **Supplies** |
 
 ## Class Buffs
@@ -26,8 +24,8 @@ Features marked <Badge type="warning" text="beta" /> are experimental: on in bet
 - Vampiric Embrace and Shadowform are for Shadow priests and therefore off by default.
 - Left-click casts the single-target version on yourself, never the prayer.
 
-## Group <Badge type="warning" text="beta" />
-Prayer of Fortitude, Prayer of Shadow Protection and Prayer of Spirit (Spirit only for players who use mana). A group line shows how many players miss the buff; left-click casts the prayer on one of them, **Ctrl+Left-click** the single version. **Check in**: **Always**, **Dungeons & raids only** or **Raids only**.
+## Group
+Prayer of Fortitude, Prayer of Shadow Protection and Prayer of Spirit (Spirit only for players who use mana). A group line shows how many players miss the buff; left-click casts the prayer on one of them, **Ctrl+Left-click** the single version. If only one player misses it, left-click casts the single version (see [Group version from](../settings#group)). **Check in**: **Always**, **Dungeons & raids only** or **Raids only**.
 
 ## Supplies
 | Reagent | For | From level | Min. | Refill to |
@@ -36,10 +34,12 @@ Prayer of Fortitude, Prayer of Shadow Protection and Prayer of Spirit (Spirit on
 | Sacred Candle | higher ranks of the prayers | 56–60 | 10 | 20 |
 | Light Feather | Levitate | 34 | 10 | 20 |
 
+With the WoW Forever talent **Reagent Economy** learned, no reagents are needed and these warnings are skipped.
+
 Only the candle your highest prayer rank needs is checked.
 
 ::: tip Recommended setup
-Shadow priests: tick Shadowform and Vampiric Embrace. Healers: tick **Group buffs** with **Dungeons & raids only** and turn on the **Expiry warning** so you renew Fortitude before the raid notices.
+Shadow priests: tick Shadowform and Vampiric Embrace. Healers: set **Check in** to **Dungeons & raids only** and keep the **Expiry warning** on so you renew Fortitude before the raid notices.
 :::
 
 <DocShot src="/shots/br/c05-priest-group-candles.png" alt="Group reminder for Fortitude and low candles" :width="362" :height="138" />

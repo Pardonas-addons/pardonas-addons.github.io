@@ -29,6 +29,8 @@ Shamans keep a shield on themselves and an imbue on each weapon. The Buff Remind
 | Shiny Fish Scale | Water Breathing | 22 | 10 | 20 |
 | Fish Oil | Water Walking | 28 | 10 | 20 |
 
+With the WoW Forever talent **Reagent Economy** learned, no reagents are needed and these warnings are skipped.
+
 ::: tip Recommended setup
 Enhancement shamans: cast your main-hand and off-hand imbue once each – the addon remembers both separately. Raise **Min.** for Ankh to 2 before a raid.
 :::

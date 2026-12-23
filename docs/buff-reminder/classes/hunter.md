@@ -8,23 +8,21 @@ description: "Buff Reminder for Hunters: watches your aspect and Trueshot Aura, 
 
 Hunters get the most out of the Buff Reminder: your aspect, your pet and your ammunition are all covered – and running out of arrows in the middle of a fight is a thing of the past.
 
-Features marked <Badge type="warning" text="beta" /> are experimental: on in beta versions, off by default in releases – see [Versions](../#versions).
-
 ## At a glance
 | Reminder | Shows when | Left-click | Tab |
 |---|---|---|---|
 | Aspect | no aspect is active | casts the aspect you used last | **Class Buffs** |
 | Trueshot Aura | you don't have it (talent) | casts it | **Class Buffs** |
-| **Pet missing** <Badge type="warning" text="beta" /> | no pet is out | Call Pet | **Pet** |
-| **Pet dead** <Badge type="warning" text="beta" /> | your pet is dead | Revive Pet | **Pet** |
-| **Feed pet** <Badge type="warning" text="beta" /> | your pet is content or unhappy | feeds the best food it eats | **Pet** |
+| **Pet missing** | no pet is out | Call Pet | **Pet** |
+| **Pet dead** | your pet is dead | Revive Pet | **Pet** |
+| **Feed pet** | your pet is content or unhappy | feeds the best food it eats | **Pet** |
 | **Ammunition** | fewer than **Min.** of your equipped ammo | outside of towns: remind me in the next town; at a vendor: restock | **Supplies** |
 
 ## Class Buffs
 - **Aspect** covers every aspect you know (Hawk, Monkey, Cheetah, Pack, Wild and more). Left-click casts the one you used last; with the **Variant menu on right-click** you pick another one.
 - Trueshot Aura is a talent and only shows up once you have learned it.
 
-## Pet <Badge type="warning" text="beta" />
+## Pet
 - **Pet missing:** left-click calls your pet. Right-click offers Call Pet and Revive Pet.
 - **Pet dead:** left-click revives it.
 - **Feed pet:** appears when your pet is content or unhappy; with **Only when unhappy** only when it is unhappy. Left-click feeds the best food your pet accepts. Right-click shows **Pet food in your bags** – only food your pet really eats – with ★ favorites. No reminder while your pet is eating, in combat or while you are mounted.

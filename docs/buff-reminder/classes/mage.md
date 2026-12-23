@@ -8,8 +8,6 @@ description: "Buff Reminder for Mages: keeps Arcane Intellect and your armor up,
 
 Mages buff, conjure and teleport. The Buff Reminder keeps Arcane Intellect and your armor up, reminds you to conjure food, water and a mana gem, and watches your runes and powder.
 
-Features marked <Badge type="warning" text="beta" /> are experimental: on in beta versions, off by default in releases – see [Versions](../#versions).
-
 ## At a glance
 | Reminder | Shows when | Left-click | Tab |
 |---|---|---|---|
@@ -17,7 +15,7 @@ Features marked <Badge type="warning" text="beta" /> are experimental: on in bet
 | **Armor** | no armor is active | casts the armor you used last | **Class Buffs** |
 | Conjured water / food | fewer than **Food/water below** in your bags | conjures the highest rank | **Class Buffs** |
 | Mana gem | no mana gem in your bags | conjures it | **Class Buffs** |
-| Arcane Brilliance <Badge type="warning" text="beta" /> | party or raid members with mana miss it | group version on one of them | **Group** |
+| Arcane Brilliance | party or raid members with mana miss it | group version on one of them | **Group** |
 | Runes, powder, feathers | fewer than **Min.** in your bags | outside of towns: remind me in the next town; at a vendor: restock | **Supplies** |
 
 ## Class Buffs
@@ -29,8 +27,8 @@ Features marked <Badge type="warning" text="beta" /> are experimental: on in bet
 - Mana gem from level 28: appears when you carry no mana gem of any rank.
 - Left-click conjures the highest rank you know. These reminders work everywhere, also outside of instances.
 
-## Group <Badge type="warning" text="beta" />
-Arcane Brilliance for everyone in your party or raid who uses mana. **Check in**: **Always**, **Dungeons & raids only** or **Raids only**. Left-click casts the group version, **Ctrl+Left-click** Arcane Intellect.
+## Group
+Arcane Brilliance for everyone in your party or raid who uses mana. **Check in**: **Always**, **Dungeons & raids only** or **Raids only**. Left-click casts the group version, **Ctrl+Left-click** Arcane Intellect. If only one player misses it, left-click casts the single version (see [Group version from](../settings#group)).
 
 ## Supplies
 | Reagent | For | From level | Min. | Refill to |
@@ -39,6 +37,8 @@ Arcane Brilliance for everyone in your party or raid who uses mana. **Check in**
 | Rune of Teleportation | teleports | 20 | 5 | 10 |
 | Rune of Portals | portals | 40 | 5 | 10 |
 | Light Feather | Slow Fall | 12 | 10 | 20 |
+
+With the WoW Forever talent **Reagent Economy** learned, no reagents are needed and these warnings are skipped.
 
 A reagent is only checked once you know a spell that uses it. Reagent vendors sell all of them, so one click in the **Restock** window fills everything up.
 

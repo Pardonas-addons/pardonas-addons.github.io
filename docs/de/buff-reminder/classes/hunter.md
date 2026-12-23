@@ -8,23 +8,21 @@ description: "Buff Reminder für Jäger: prüft Aspekt und Aura des Volltreffers
 
 Jäger holen am meisten aus dem Buff Reminder heraus: Aspekt, Tier und Munition sind abgedeckt – und mitten im Kampf ohne Pfeile dazustehen, ist vorbei.
 
-Funktionen mit <Badge type="warning" text="beta" /> sind experimentell: in Beta-Versionen an, in Releases standardmäßig aus – siehe [Versionen](../#versionen).
-
 ## Auf einen Blick
 | Erinnerung | Erscheint, wenn | Linksklick | Tab |
 |---|---|---|---|
 | Aspekt | kein Aspekt aktiv ist | zaubert den zuletzt genutzten | **Klassenbuffs** |
 | Aura des Volltreffers | sie dir fehlt (Talent) | zaubert sie | **Klassenbuffs** |
-| **Tier fehlt** <Badge type="warning" text="beta" /> | kein Tier draußen ist | Tier rufen | **Tier** |
-| **Tier ist tot** <Badge type="warning" text="beta" /> | dein Tier tot ist | Tier wiederbeleben | **Tier** |
-| **Tier füttern** <Badge type="warning" text="beta" /> | dein Tier zufrieden oder unglücklich ist | füttert das beste Futter, das es frisst | **Tier** |
+| **Tier fehlt** | kein Tier draußen ist | Tier rufen | **Tier** |
+| **Tier ist tot** | dein Tier tot ist | Tier wiederbeleben | **Tier** |
+| **Tier füttern** | dein Tier zufrieden oder unglücklich ist | füttert das beste Futter, das es frisst | **Tier** |
 | **Munition** | weniger als **Min.** der angelegten Munition | außerhalb von Städten: in der nächsten Stadt erinnern; beim Händler: auffüllen | **Vorräte** |
 
 ## Klassenbuffs
 - **Aspekt** umfasst alle Aspekte, die du kennst (Falke, Affe, Gepard, Rudel, Wildnis und mehr). Der Linksklick zaubert den zuletzt genutzten; mit dem **Variantenmenü per Rechtsklick** wählst du einen anderen.
 - Aura des Volltreffers ist ein Talent und erscheint erst, wenn du es gelernt hast.
 
-## Tier <Badge type="warning" text="beta" />
+## Tier
 - **Tier fehlt:** Linksklick ruft dein Tier. Rechtsklick bietet Tier rufen und Tier wiederbeleben.
 - **Tier ist tot:** Linksklick belebt es wieder.
 - **Tier füttern:** erscheint, wenn dein Tier zufrieden oder unglücklich ist; mit **Nur wenn unglücklich** nur bei unglücklich. Linksklick füttert das beste Futter, das dein Tier frisst. Rechtsklick zeigt **Tierfutter in den Taschen** – nur Futter, das dein Tier wirklich frisst – mit ★-Favoriten. Keine Erinnerung, solange dein Tier frisst, im Kampf oder beritten.

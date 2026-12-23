@@ -24,9 +24,7 @@ Pardona's Buff Reminder zeigt alle fehlenden Buffs in einer kleinen Liste auf de
 Für jede Klasse. Klassen mit vielen eigenen Buffs (Priester, Magier, Paladin, Hexenmeister, Schamane, Jäger) profitieren am meisten; Essen, Fläschchen, Rollen und Vorräte helfen allen.
 
 ## Versionen
-- **Stabil:** 1.6.1 – neu (beta): **Alles stummschalten**, **Ruhe in Rastgebieten** und **Anzeigen, wenn ein Zauber gerade nicht wirkbar ist**; die Rang-Warnung erscheint außerhalb des Kampfes jetzt sofort.
-- **Beta:** zurzeit keine.
+- **Stabil:** 1.8.1 – seit 1.8.0 sind Tier-Erinnerungen, Gruppenbuffs, Paladin-Segen, eigene Buffs, die Rang-Warnung und Alles stummschalten keine Beta mehr; 1.8.1 kennt das WoW-Forever-Talent **Reagenzwirtschaft**.
+- **Beta:** 1.9.0-beta1 – neu: **Profile**, z. B. eines für deinen Main und eines für Twinks.
 
-Seit 1.5.0 sind Warnung vor Ablauf, Vorräte und Auffüllen beim Händler, Steine, Öle und Gifte per Klick, Elixiere, Rollen, Verfolgung und das Variantenmenü keine Beta mehr und standardmäßig an.
-
-Funktionen mit **(beta)** sind experimentell: in Beta-Versionen an, in Releases standardmäßig aus. Du kannst sie in den Einstellungen jederzeit einschalten. Zurzeit in Beta: Tier-Erinnerungen, Gruppenbuffs, die Rang-Warnung, Alles stummschalten, Ruhe in Rastgebieten und die Anzeige nicht wirkbarer Zauber.
+Funktionen mit **(beta)** sind experimentell: in Beta-Versionen an, in Releases standardmäßig aus. Du kannst sie in den Einstellungen jederzeit einschalten. Zurzeit in Beta: Ruhe in Rastgebieten (auch in Beta-Versionen standardmäßig aus), die Anzeige nicht wirkbarer Zauber und Profile (nur Beta-Version).

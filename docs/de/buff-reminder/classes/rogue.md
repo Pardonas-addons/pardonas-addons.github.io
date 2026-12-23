@@ -29,6 +29,8 @@ Gifte laufen nach Zeit und nach Ladungen ab. Die Warnung erscheint, wenn eins vo
 | Blitzstrahlpulver | Verschwinden | 22 | 10 | 20 |
 | Blendungspulver | Blenden | 34 | 5 | 10 |
 
+Mit dem WoW-Forever-Talent **Reagenzwirtschaft** brauchst du keine Reagenzien; diese Warnungen entfallen dann.
+
 Trag auch deine Gifte unter **Eigene Items** ein: Du wirst gewarnt, bevor der letzte Stapel weg ist, und das Fenster **Auffüllen** füllt sie beim Gifthändler auf.
 
 ::: tip Empfohlene Einstellung

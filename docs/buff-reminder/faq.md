@@ -35,8 +35,20 @@ With Pally Power loaded the addon leaves blessings to Pally Power (**Off while P
 ## I use a lower spell rank on purpose
 Right-click the line and pick **Accept Rank N of &lt;spell&gt;** or **Accept all ranks of &lt;spell&gt;**. Accepted ranks are listed on the **Ranks** tab, where the **x** removes them again. To turn the warning off completely, untick **Low spell rank warning** there.
 
+## I can't drag items from my bags into the settings
+The game's options window closes your bags while it is open. Type the item's name (or its ID) into the field and press Enter – it is looked up in your bags and equipped items. Or use `/br buff add` / `/br item add` and shift-click the item into the chat line.
+
+## Why no food or tracking reminders in battlegrounds?
+They are off there by default: food, elixirs and scrolls are lost on every death, and there is nothing to gather. Turn them back on under **Display › Battlegrounds & arenas**.
+
+## I get no reagent warnings any more
+You have probably learned the WoW Forever talent **Reagent Economy**: class abilities then need no vendor reagents, so the addon skips these warnings. The Supplies tab says so in a grey line.
+
+## How do I use different settings on my alts?
+With profiles (beta, 1.9.0-beta1): create one on the **Profiles** tab, e.g. "Alts", and choose it on each alt. Class buffs, supplies and your own buffs and items stay with each character anyway.
+
 ## Start over
-`/br reset` resets position and settings.
+`/br reset` resets the current profile and the settings of this character (other profiles stay).
 
 ## Troubleshooting
 

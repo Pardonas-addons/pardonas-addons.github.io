@@ -144,7 +144,7 @@ const de: PardonaLocale = {
         },
         versions: { stable: 'Version', beta: 'Beta', alpha: 'Alpha' },
         status: {
-          buffReminder: 'Stabil',
+          buffReminder: 'Stabil + Beta',
           tooltips: 'Beta',
           ui: 'Alpha – in Entwicklung'
         },
