@@ -81,7 +81,7 @@ export const addons: Addon[] = [
   {
     id: 'buffReminder',
     quality: 'epic',
-    versions: { stable: '1.6.1' },
+    versions: { stable: '1.8.1', beta: '1.9.0' },
     handbook: '/buff-reminder/',
     repo: 'https://github.com/Pardonas-addons/pardonas-buff-reminder',
     stores: {

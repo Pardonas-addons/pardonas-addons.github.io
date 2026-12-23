@@ -29,6 +29,8 @@ Schamanen halten einen Schild auf sich und eine Verzauberung auf jeder Waffe. De
 | Glänzende Fischschuppe | Wasseratmung | 22 | 10 | 20 |
 | Fischöl | Wasserwandeln | 28 | 10 | 20 |
 
+Mit dem WoW-Forever-Talent **Reagenzwirtschaft** brauchst du keine Reagenzien; diese Warnungen entfallen dann.
+
 ::: tip Empfohlene Einstellung
 Verstärker: Zauber Haupthand- und Nebenhand-Verzauberung je einmal – das Addon merkt sich beide getrennt. Setz **Min.** für Ankh vor einem Raid auf 2.
 :::

@@ -8,8 +8,6 @@ description: "Buff Reminder für Magier: hält Arkane Intelligenz und deine Rüs
 
 Magier buffen, zaubern herbei und teleportieren. Der Buff Reminder hält Arkane Intelligenz und deine Rüstung aufrecht, erinnert ans Herbeizaubern von Essen, Wasser und Manastein und behält Runen und Pulver im Blick.
 
-Funktionen mit <Badge type="warning" text="beta" /> sind experimentell: in Beta-Versionen an, in Releases standardmäßig aus – siehe [Versionen](../#versionen).
-
 ## Auf einen Blick
 | Erinnerung | Erscheint, wenn | Linksklick | Tab |
 |---|---|---|---|
@@ -17,7 +15,7 @@ Funktionen mit <Badge type="warning" text="beta" /> sind experimentell: in Beta-
 | **Rüstung** | keine Rüstung aktiv ist | zaubert die zuletzt genutzte | **Klassenbuffs** |
 | Herbeigezaubertes Wasser / Essen | weniger als **Essen/Wasser unter** in den Taschen | zaubert den höchsten Rang herbei | **Klassenbuffs** |
 | Manastein | kein Manastein in den Taschen | zaubert ihn herbei | **Klassenbuffs** |
-| Arkane Brillanz <Badge type="warning" text="beta" /> | Gruppen- oder Schlachtzugsmitgliedern mit Mana fehlt sie | Gruppenversion auf einen von ihnen | **Gruppe** |
+| Arkane Brillanz | Gruppen- oder Schlachtzugsmitgliedern mit Mana fehlt sie | Gruppenversion auf einen von ihnen | **Gruppe** |
 | Runen, Pulver, Federn | weniger als **Min.** in den Taschen | außerhalb von Städten: in der nächsten Stadt erinnern; beim Händler: auffüllen | **Vorräte** |
 
 ## Klassenbuffs
@@ -29,8 +27,8 @@ Funktionen mit <Badge type="warning" text="beta" /> sind experimentell: in Beta-
 - Manastein ab Stufe 28: erscheint, wenn du keinen Manastein irgendeines Rangs dabei hast.
 - Der Linksklick zaubert den höchsten Rang herbei, den du kennst. Diese Erinnerungen gelten überall, auch außerhalb von Instanzen.
 
-## Gruppe <Badge type="warning" text="beta" />
-Arkane Brillanz für alle in Gruppe oder Schlachtzug, die Mana nutzen. **Prüfen in**: **Immer**, **Nur Dungeon & Raid** oder **Nur Raid**. Linksklick zaubert die Gruppenversion, **Strg+Linksklick** Arkane Intelligenz.
+## Gruppe
+Arkane Brillanz für alle in Gruppe oder Schlachtzug, die Mana nutzen. **Prüfen in**: **Immer**, **Nur Dungeon & Raid** oder **Nur Raid**. Linksklick zaubert die Gruppenversion, **Strg+Linksklick** Arkane Intelligenz. Fehlt sie nur einem Spieler, wirkt der Linksklick die Einzelversion (siehe [Gruppenversion ab](../settings#gruppe)).
 
 ## Vorräte
 | Reagenz | Wofür | Ab Stufe | Min. | Auffüllen |
@@ -39,6 +37,8 @@ Arkane Brillanz für alle in Gruppe oder Schlachtzug, die Mana nutzen. **Prüfen
 | Rune der Teleportation | Teleporte | 20 | 5 | 10 |
 | Rune der Portale | Portale | 40 | 5 | 10 |
 | Leichte Feder | Langsamer Fall | 12 | 10 | 20 |
+
+Mit dem WoW-Forever-Talent **Reagenzwirtschaft** brauchst du keine Reagenzien; diese Warnungen entfallen dann.
 
 Ein Reagenz wird erst geprüft, wenn du einen Zauber kennst, der es braucht. Reagenzienhändler verkaufen alle, ein Klick im Fenster **Auffüllen** füllt also alles auf.
 

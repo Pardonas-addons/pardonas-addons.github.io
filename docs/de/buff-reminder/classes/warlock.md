@@ -8,15 +8,13 @@ description: "Buff Reminder für Hexenmeister: prüft Rüstung, Gesundheitsstein
 
 Hexenmeister brauchen ihre Rüstung, ihre Steine, ihren Dämon und vor allem Seelensplitter. Der Buff Reminder behält alles im Blick und beschwört mit einem Klick den richtigen Dämon.
 
-Funktionen mit <Badge type="warning" text="beta" /> sind experimentell: in Beta-Versionen an, in Releases standardmäßig aus – siehe [Versionen](../#versionen).
-
 ## Auf einen Blick
 | Erinnerung | Erscheint, wenn | Linksklick | Tab |
 |---|---|---|---|
 | **Rüstung** | keine Rüstung aktiv ist | zaubert die zuletzt genutzte | **Klassenbuffs** |
 | Gesundheitsstein | keiner in den Taschen | erschafft einen | **Klassenbuffs** |
 | Seelenstein | keiner in den Taschen | erschafft einen | **Klassenbuffs** |
-| **Dämon fehlt** <Badge type="warning" text="beta" /> | kein Dämon draußen ist | beschwört den Dämon aus **Dämon beschwören** | **Tier** |
+| **Dämon fehlt** | kein Dämon draußen ist | beschwört den Dämon aus **Dämon beschwören** | **Tier** |
 | Seelensplitter | weniger als **Min.** in den Taschen | außerhalb von Städten: in der nächsten Stadt erinnern | **Vorräte** |
 
 ## Klassenbuffs
@@ -26,7 +24,7 @@ Funktionen mit <Badge type="warning" text="beta" /> sind experimentell: in Beta-
 - Gesundheitsstein ab Stufe 10, Seelenstein ab Stufe 18 – je eine Zeile, wenn du keinen irgendeines Rangs dabei hast (verbesserte Gesundheitssteine zählen mit).
 - Der Linksklick erschafft den höchsten Rang, den du kennst.
 
-## Tier <Badge type="warning" text="beta" />
+## Tier
 - **Dämon fehlt:** Linksklick beschwört den Dämon aus **Dämon beschwören** – Standard **Zuletzt beschworen**. Rechtsklick zeigt jeden Dämon, den du kennst; der gewählte wird deine Wahl.
 - Ohne Seelensplitter beschwört der Linksklick deinen Wichtel.
 

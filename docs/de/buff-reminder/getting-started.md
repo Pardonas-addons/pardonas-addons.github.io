@@ -30,7 +30,7 @@ Mit **Neue Warnungen erscheinen** **unterhalb** oder **oberhalb** legst du fest,
 | Fehlender oder ablaufender Buff | zaubert den Buff | stummschalten oder Variante wählen (Aura, Siegel, Rüstung …) |
 | Essen, Fläschchen, Elixier, Rolle, Waffen-Item | benutzt das beste Item aus den Taschen | Item wählen, Favoriten markieren (★), stummschalten |
 | Verfolgung aus | schaltet alle fehlenden Verfolgungen ein | stummschalten |
-| Gruppenbuff | Gruppenversion auf den Spieler, dem er fehlt; **Strg+Linksklick**: Einzelversion | stummschalten |
+| Gruppenbuff | Gruppenversion, oder die Einzelversion, wenn er nur wenigen Spielern fehlt (siehe [Gruppe](./settings#gruppe)); **Strg+Linksklick**: immer die Einzelversion | stummschalten |
 | Tier (Jäger) / Dämon (Hexenmeister) | rufen, wiederbeleben, füttern oder beschwören | Zauber oder Futter wählen, stummschalten |
 | Vorrat knapp | außerhalb von Städten: **in der nächsten Stadt erinnern**; bei offenem Händler: **auffüllen** | stummschalten |
 
@@ -38,7 +38,7 @@ Mit **Neue Warnungen erscheinen** **unterhalb** oder **oberhalb** legst du fest,
 
 Die kleine Hinweiszeile unter jeder Erinnerung sagt dir immer, was ein Klick tut. Der Linksklick braucht **Linksklick zaubert Buff** (standardmäßig an).
 
-**Stummschalten:** Rechtsklick → **5 Min**, **15 Min**, **60 Min** oder **Sitzung**. `/br unmute` oder **Stumm aufheben** hebt alle Stummschaltungen auf. Mit **Alles stummschalten** (beta) schaltet das Menü auch alle Erinnerungen auf einmal stumm – siehe [Funktionen](./features#anzeige).
+**Stummschalten:** Rechtsklick → **5 Min**, **15 Min**, **60 Min** oder **Sitzung**. `/br unmute` oder **Stumm aufheben** hebt alle Stummschaltungen auf. Mit **Alles stummschalten** schaltet das Menü auch alle Erinnerungen auf einmal stumm – siehe [Funktionen](./features#anzeige).
 
 Im Kampf kann sich die Liste nicht ändern (WoW schützt anklickbare Knöpfe im Kampf). Schon angezeigte Erinnerungen lassen sich weiter anklicken; neue erscheinen nach dem Kampf.
 
@@ -54,9 +54,15 @@ Makro-Alternative: `/click PardonasBuffReminderKeyButton`
 | `/br move` / `/br lock` | Liste zum Verschieben entsperren / fixieren |
 | `/br test` | Test-Erinnerung anzeigen |
 | `/br unmute` | alle Stummschaltungen aufheben |
-| `/br mute <1-1440>` / `/br mute session` | alle Erinnerungen N Minuten oder die Sitzung stummschalten (beta; geht auch bei ausgeschaltetem Schalter) |
+| `/br mute <1-1440>` / `/br mute session` | alle Erinnerungen N Minuten oder die Sitzung stummschalten (geht auch bei ausgeschaltetem Schalter) |
+| `/br buff add <Item-Link \| Zauber-ID \| Name>` | einen Eintrag unter **Eigene Buffs** hinzufügen (Item per Shift-Klick in die Chatzeile setzen) |
+| `/br buff list` / `/br buff remove <Nummer>` | eigene Buffs auflisten / entfernen |
+| `/br item add <Item-Link \| Item-ID \| Name>` | einen Eintrag unter **Eigene Items** (Vorräte) hinzufügen |
+| `/br item list` / `/br item remove <Nummer>` | eigene Items auflisten / entfernen |
+| `/br profile` / `/br profile list` | deine Profile anzeigen (beta) |
+| `/br profile <Name>` | zu einem vorhandenen Profil wechseln – praktisch für Makros (beta) |
 | `/br minimap` | gemeinsamen Pardona-Minimap-Button ein/aus |
 | `/br auras` | aktive Buffs mit Namen und Spell-ID auflisten |
 | `/br debug` | Angaben für Fehlermeldungen, inkl. aller Pardona-Addons |
-| `/br reset` | Position und Einstellungen zurücksetzen |
+| `/br reset` | aktuelles Profil und die Einstellungen dieses Charakters zurücksetzen (andere Profile bleiben) |
 | `/pardona` | welche Pardona-Addons und welche Lib-Version geladen sind |

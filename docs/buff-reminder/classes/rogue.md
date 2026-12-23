@@ -29,6 +29,8 @@ Poisons run out by time and by charges. The warning appears when either one reac
 | Flash Powder | Vanish | 22 | 10 | 20 |
 | Blinding Powder | Blind | 34 | 5 | 10 |
 
+With the WoW Forever talent **Reagent Economy** learned, no reagents are needed and these warnings are skipped.
+
 Add your poisons under **Your items** as well: you are warned before your last stack is gone, and the **Restock** window refills them at a poison vendor.
 
 ::: tip Recommended setup

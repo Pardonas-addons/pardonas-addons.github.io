@@ -35,8 +35,20 @@ Mit geladenem Pally Power überlässt das Addon die Segen Pally Power (**Aus, so
 ## Ich nutze bewusst einen niedrigeren Rang
 Rechtsklick auf die Zeile und **Rang N von &lt;Zauber&gt; akzeptieren** oder **Alle Ränge von &lt;Zauber&gt; akzeptieren** wählen. Akzeptierte Ränge stehen im Tab **Ränge**; das **X** entfernt sie wieder. Ganz abschalten: dort **Warnung bei niedrigen Zauberrängen** abhaken.
 
+## Ich kann keine Items aus den Taschen in die Einstellungen ziehen
+Das Optionsfenster des Spiels schließt deine Taschen, solange es offen ist. Gib den Namen (oder die ID) des Items ins Feld ein und drück Enter – gesucht wird in Taschen und Ausrüstung. Oder nutze `/br buff add` bzw. `/br item add` und setz das Item per Shift-Klick in die Chatzeile.
+
+## Warum keine Erinnerungen an Essen oder Verfolgung auf Schlachtfeldern?
+Sie sind dort standardmäßig aus: Essen, Elixiere und Rollen gehen bei jedem Tod verloren, und zu sammeln gibt es nichts. Wieder einschalten kannst du sie unter **Anzeige › Schlachtfelder & Arenen**.
+
+## Ich bekomme keine Reagenzien-Warnungen mehr
+Du hast vermutlich das WoW-Forever-Talent **Reagenzwirtschaft** gelernt: Klassenfähigkeiten brauchen dann keine Reagenzien vom Händler, deshalb entfallen diese Warnungen. Der Tab Vorräte sagt das in einer grauen Zeile.
+
+## Wie nutze ich andere Einstellungen auf meinen Twinks?
+Mit Profilen (beta, 1.9.0-beta1): Leg im Tab **Profile** eines an, z. B. „Twinks“, und wähle es auf jedem Twink. Klassenbuffs, Vorräte und deine eigenen Buffs und Items bleiben ohnehin bei jedem Charakter.
+
 ## Neu anfangen
-`/br reset` setzt Position und Einstellungen zurück.
+`/br reset` setzt das aktuelle Profil und die Einstellungen dieses Charakters zurück (andere Profile bleiben).
 
 ## Fehlerbehebung
 

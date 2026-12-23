@@ -38,7 +38,7 @@ Dwarven miners: keep Find Minerals and Find Treasure on together – one click a
 - Tick Well Fed on the **Other Buffs** tab. Any food that gives Well Fed is recognized.
 - Left-click eats the best food: favorites first, then food with an experience bonus (while you can still gain experience), then the food whose stats suit your class best, then the bigger stack. Only food you are high enough level for is offered.
 - Right-click shows **Food in your bags** with each food's category (e.g. **Stamina**, **Spirit**, **Profession**), an **XP** badge for food with an experience bonus and the line left-click would use marked **best choice**.
-- While you eat, the reminder counts down – **Eating … s**, then **Almost well fed …** – with the hint **Stay seated**.
+- While you eat, the reminder counts down – **Eating … s**, then **Almost well fed …** – with the hint **Stay seated**. Drinking alone does not start the countdown.
 
 <DocShot src="/shots/br/s12-food-menu.png" alt="Right-click menu: food in your bags with XP badge and best choice" :width="360" :height="429" />
 
@@ -53,7 +53,7 @@ Dwarven miners: keep Find Minerals and Find Treasure on together – one click a
 <DocShot src="/shots/br/s05-stones-oils-menu.png" alt="Right-click menu: stones and oils in your bags" :width="360" :height="378" />
 
 ## First Aid and crafting reagents: Your items
-- Add any item under **Your items** on the **Supplies** tab: click **Add item:**, then Shift-click the item or drag it onto the field. Up to 20 items per character, each with **Min.**, **Critical** and **Refill to**. **Only items in your bags are counted.**
+- Add any item under **Your items** on the **Supplies** tab: click **Add item:**, then Shift-click the item or drag it onto the field – or type its name and press Enter. Up to 20 items per character, each with **Min.**, **Critical** and **Refill to**. **Only items in your bags are counted.**
 - First Aid: add your bandages to be warned before the last one is gone.
 - Crafters: add the reagents you buy all the time – e.g. Crystal Vial (Alchemy), Silken Thread (Tailoring, Leatherworking), Strong Flux (Blacksmithing), Salt (Leatherworking) or Hot Spices (Cooking).
 - With **Restock at vendors** the **Restock** window opens at the trade supplies vendor and refills them up to **Refill to** with one click on **Buy**.

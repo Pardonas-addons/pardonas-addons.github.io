@@ -38,7 +38,7 @@ Zwergische Bergleute: Mineraliensuche und Schatzsuche zusammen anlassen – ein 
 - Hak Satt im Tab **Weitere Buffs** an. Erkannt wird jedes Essen, das „Satt“ gibt.
 - Der Linksklick isst das beste Essen: Favoriten zuerst, dann Essen mit Erfahrungsbonus (solange du noch Erfahrung bekommst), dann das Essen, dessen Werte am besten zu deiner Klasse passen, dann der größere Stapel. Angeboten wird nur Essen, für das deine Stufe reicht.
 - Rechtsklick zeigt **Essen in den Taschen** mit der Kategorie jedes Essens (z. B. **Ausdauer**, **Willenskraft**, **Beruf**), einem **XP**-Abzeichen für Essen mit Erfahrungsbonus und der Zeile, die der Linksklick nehmen würde, als **beste Wahl**.
-- Während du isst, zählt die Erinnerung herunter – **Isst … s**, dann **Gleich satt …** – mit dem Hinweis **Sitzen bleiben**.
+- Während du isst, zählt die Erinnerung herunter – **Isst … s**, dann **Gleich satt …** – mit dem Hinweis **Sitzen bleiben**. Trinken allein startet keinen Countdown.
 
 <DocShot src="/shots/br/s12-food-menu.png" alt="Rechtsklick-Menü: Essen in den Taschen mit XP-Abzeichen und bester Wahl" :width="360" :height="429" />
 
@@ -53,7 +53,7 @@ Zwergische Bergleute: Mineraliensuche und Schatzsuche zusammen anlassen – ein 
 <DocShot src="/shots/br/s05-stones-oils-menu.png" alt="Rechtsklick-Menü: Steine und Öle in den Taschen" :width="360" :height="378" />
 
 ## Erste Hilfe und Handwerks-Reagenzien: Eigene Items
-- Trag jedes Item unter **Eigene Items** im Tab **Vorräte** ein: Klick auf **Item hinzufügen:**, dann das Item per Shift-Klick wählen oder auf das Feld ziehen. Bis zu 20 Items pro Charakter, jedes mit **Min.**, **Kritisch** und **Auffüllen**. **Gezählt werden nur Items in den Taschen.**
+- Trag jedes Item unter **Eigene Items** im Tab **Vorräte** ein: Klick auf **Item hinzufügen:**, dann das Item per Shift-Klick wählen oder auf das Feld ziehen – oder den Namen eintippen und Enter drücken. Bis zu 20 Items pro Charakter, jedes mit **Min.**, **Kritisch** und **Auffüllen**. **Gezählt werden nur Items in den Taschen.**
 - Erste Hilfe: Trag deine Verbände ein, dann wirst du gewarnt, bevor der letzte weg ist.
 - Handwerker: Trag die Reagenzien ein, die du ständig kaufst – z. B. Kristallphiole (Alchemie), Seidenfaden (Schneiderei, Lederverarbeitung), Starkes Flussmittel (Schmiedekunst), Salz (Lederverarbeitung) oder Scharfe Gewürze (Kochkunst).
 - Mit **Beim Händler auffüllen** geht beim Handwerkswarenhändler das Fenster **Auffüllen** auf und füllt sie mit einem Klick auf **Kaufen** bis **Auffüllen** auf.
